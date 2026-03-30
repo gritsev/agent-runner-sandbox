@@ -9,7 +9,7 @@ A minimal TypeScript toolkit for building agent runners with:
 This repository is not a full production runner.
 It is a clean public extraction of a few patterns that matter in real agentic execution systems.
 
-It is part of a small public series:
+It is part of a small public code series:
 - `agent-code-playbook-kit` for process IR and compiled runtime playbooks
 - `agent-code-observer-mcp` for semantic tool surfaces and MCP bridging
 - `agent-code-a2ui-contracts` for structured rich-answer contracts
