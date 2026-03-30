@@ -1,0 +1,27 @@
+{
+  "name": "demo-job",
+  "locks": ["repo:demo", "connection:demo=1"],
+  "policy": {
+    "exec": {
+      "allowCommands": ["node"],
+      "timeoutMs": 5000
+    }
+  },
+  "steps": [
+    {
+      "type": "exec",
+      "command": "node",
+      "args": ["-e", "console.log('hello from demo job')"]
+    }
+  ],
+  "delivery": {
+    "mode": "artifact",
+    "requirements": [
+      {
+        "kind": "artifact",
+        "type": "log",
+        "minCount": 1
+      }
+    ]
+  }
+}
