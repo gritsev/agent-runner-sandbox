@@ -1,5 +1,5 @@
 {
-  "name": "agent-runner-sandbox",
+  "name": "agent-code-runner-sandbox",
   "version": "0.1.0",
   "private": false,
   "type": "module",
@@ -18,4 +18,3 @@
     "node": ">=22.0.0"
   }
 }
-

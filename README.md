@@ -1,4 +1,4 @@
-# agent-runner-sandbox
+# agent-code-runner-sandbox
 
 A minimal TypeScript toolkit for building agent runners with:
 - explicit sandbox policy
@@ -8,6 +8,12 @@ A minimal TypeScript toolkit for building agent runners with:
 
 This repository is not a full production runner.
 It is a clean public extraction of a few patterns that matter in real agentic execution systems.
+
+It is part of a small public series:
+- `agent-code-playbook-kit` for process IR and compiled runtime playbooks
+- `agent-code-observer-mcp` for semantic tool surfaces and MCP bridging
+- `agent-code-a2ui-contracts` for structured rich-answer contracts
+- `org-aware-agents` for the docs-first architecture layer
 
 ## Why this exists
 
@@ -58,3 +64,9 @@ See `examples/job.json`.
 
 These patterns come from production work on agent execution systems where permissions, approvals, audit, and bounded execution matter more than raw model cleverness.
 
+## Related repos
+
+- [org-aware-agents](https://github.com/gritsev/org-aware-agents)
+- [agent-code-playbook-kit](https://github.com/gritsev/agent-code-playbook-kit)
+- [agent-code-observer-mcp](https://github.com/gritsev/agent-code-observer-mcp)
+- [agent-code-a2ui-contracts](https://github.com/gritsev/agent-code-a2ui-contracts)
